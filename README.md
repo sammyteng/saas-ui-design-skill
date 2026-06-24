@@ -7,6 +7,12 @@
 [![Lines](https://img.shields.io/badge/Lines-5,866-orange)]()
 [![License](https://img.shields.io/badge/License-MIT-lightgrey)]()
 
+## 🗺️ 一图看懂流程
+
+![SaaS 页面设计五步生成流程](references/flow.svg)
+
+> 🟪 新写代码 · 🟩 复用现成 · 🟧 省钱闸门 · ⬜ 输入/输出
+
 ## 💡 这是什么？
 
 一个可供 AI Agent 即时调用的 SaaS UI 设计决策引擎。覆盖从 **Landing Page 到 Dashboard**、从 **Hero Section 到 Empty State** 的全链路 SaaS 设计知识。

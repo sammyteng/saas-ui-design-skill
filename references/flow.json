@@ -1,0 +1,41 @@
+{
+  "skill": "saas-ui-design",
+  "title": "SaaS 页面设计五步生成流程",
+  "nodes": [
+    {
+      "title": "设计需求",
+      "subtitle": "用户说要做什么 SaaS 页面",
+      "type": "io"
+    },
+    {
+      "title": "识别页面类型",
+      "subtitle": "从 24 种页面类型里匹配一种",
+      "type": "reuse"
+    },
+    {
+      "title": "组装区块骨架",
+      "subtitle": "按页面类型拼必含区块结构",
+      "type": "code"
+    },
+    {
+      "title": "套设计 Token",
+      "subtitle": "选配色字体间距现成方案",
+      "type": "reuse"
+    },
+    {
+      "title": "注入转化心理",
+      "subtitle": "按 4C 框架优化文案与 CTA",
+      "type": "code"
+    },
+    {
+      "title": "响应式性能检查",
+      "subtitle": "三断点+性能清单逐项过闸",
+      "type": "gate"
+    },
+    {
+      "title": "成品页面",
+      "subtitle": "可上线的 SaaS 页面设计稿",
+      "type": "io"
+    }
+  ]
+}
